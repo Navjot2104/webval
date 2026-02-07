@@ -1,0 +1,72 @@
+body{
+margin:0;
+padding:40px;
+text-align:center;
+font-family:'Comic Sans MS',cursive;
+overflow-x:hidden;
+background: linear-gradient(270deg,#ffd6ec,#e5d4ff,#d6f7ff,#ffeab6,#ffd6ec);
+background-size:800% 800%;
+animation:gradientMove 18s ease infinite;
+color:#6b0043;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+h1{
+font-size:42px;
+text-shadow:0 0 12px white,0 0 25px pink;
+animation:floatText 3s ease-in-out infinite;
+}
+
+@keyframes floatText{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+p{
+font-size:21px;
+max-width:720px;
+margin:20px auto;
+line-height:1.7;
+background:rgba(255,255,255,0.55);
+padding:22px;
+border-radius:25px;
+box-shadow:0 0 20px rgba(255,182,193,0.7);
+}
+
+.week a{
+display:block;
+margin:14px auto;
+padding:14px;
+width:260px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+background:linear-gradient(45deg,#fff,#ffe0f0);
+color:#ff2e88;
+box-shadow:0 0 15px pink;
+transition:0.3s;
+}
+
+.week a:hover{
+transform:scale(1.15) rotate(-1deg);
+background:linear-gradient(45deg,#ffe0f0,#fff);
+}
+
+.emoji{
+position:fixed;
+bottom:-60px;
+animation:floatUp linear forwards;
+pointer-events:none;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-110vh);opacity:0;}
+}
